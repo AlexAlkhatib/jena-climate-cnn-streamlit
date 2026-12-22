@@ -1,25 +1,19 @@
-# 🎈 Blank app template
+# 🌦️ Jena Climate — Prévision de la température
 
-A simple Streamlit app template for you to modify!
+Application Streamlit qui compare plusieurs réseaux de neurones (neurone simple, réseau dense, CNN 1D, RNN, LSTM, GRU) pour prévoir la température à Jena une heure après les cinq derniers jours d'observations.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
-
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
+## Lancement local
 
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
+Application en ligne : https://jena-climate-cnn.streamlit.app
 
-   ```
-   $ uv sync
-   ```
+## Déploiement sur Streamlit Community Cloud
 
-2. Run the app
+1. Pousser `streamlit_app.py` et `requirements.txt` dans le dépôt.
+2. Cliquer sur **Reboot** dans Streamlit Cloud.
 
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+L'entraînement des six réseaux peut prendre plusieurs minutes.
